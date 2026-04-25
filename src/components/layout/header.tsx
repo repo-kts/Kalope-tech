@@ -11,7 +11,8 @@ const NAV = [
   { href: "/about", label: "About", idx: "01" },
   { href: "/services", label: "Services", idx: "02" },
   { href: "/portfolio", label: "Work", idx: "03" },
-  { href: "/contact", label: "Contact", idx: "04" },
+  { href: "/tools", label: "Tools", idx: "04" },
+  { href: "/contact", label: "Contact", idx: "05" },
 ];
 
 export function Header() {
