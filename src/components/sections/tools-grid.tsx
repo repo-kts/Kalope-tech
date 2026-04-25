@@ -7,10 +7,18 @@ const STATUS_STYLES: Record<ToolStatus, string> = {
 };
 
 export function ToolsGrid() {
+  const count = tools.length;
+  const gridCols =
+    count === 1
+      ? "max-w-2xl mx-auto"
+      : count === 2
+        ? "md:grid-cols-2 max-w-5xl mx-auto"
+        : "md:grid-cols-2 lg:grid-cols-3";
+
   return (
     <section className="border-b border-line bg-bg">
       <div className="mx-auto max-w-[1440px] px-6 py-20 md:px-10 md:py-28">
-        <div className="grid grid-cols-1 gap-px border border-line bg-line md:grid-cols-2 lg:grid-cols-3">
+        <div className={`grid grid-cols-1 gap-px border border-line bg-line ${gridCols}`}>
           {tools.map((t) => (
             <a
               key={t.id}
