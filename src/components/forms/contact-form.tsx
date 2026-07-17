@@ -47,10 +47,10 @@ export function ContactForm() {
           <span className="text-ink">Send</span> there to reach us directly.
           If it didn't open, you can also email{" "}
           <a
-            href="mailto:contact@kalope.tech"
+            href="mailto:kalopetechservices@gmail.com"
             className="text-ink underline underline-offset-4"
           >
-            contact@kalope.tech
+            kalopetechservices@gmail.com
           </a>.
         </p>
         <button

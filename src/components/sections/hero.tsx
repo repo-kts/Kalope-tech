@@ -19,7 +19,7 @@ export function Hero() {
         <div className="flex flex-col gap-2 border-b border-line pb-5 md:flex-row md:items-center md:justify-between">
           <div className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.2em] text-ink-muted">
             <span className="inline-block h-1.5 w-1.5 animate-blink bg-accent" />
-            <span>[ 01 / Index ] — Est. 2026 · Patna, IN</span>
+            <span>[ 01 / Index ] — Est. 2026 · Kingston, CA</span>
           </div>
           <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-ink-faint">
             Now accepting Q3 briefs

@@ -10,9 +10,9 @@ export const metadata: Metadata = {
 };
 
 const CHANNELS = [
-  { label: "Email", value: "contact@kalope.tech", href: "mailto:contact@kalope.tech" },
+  { label: "Email", value: "kalopetechservices@gmail.com", href: "mailto:kalopetechservices@gmail.com" },
   { label: "Phone", value: "+91 93414 92504", href: "tel:+919341492504" },
-  { label: "Address", value: "6H/19 Bhoothnath Road\nBahadurpur Housing Colony\nPatna — 800026, Bihar, IN" },
+  { label: "Address", value: "2635 Delmar Street\nKingston, Ontario\nCanada — K7P 0H9" },
   { label: "Hours", value: "Mon – Fri · 09:00 → 19:00 IST" },
 ];
 
@@ -101,12 +101,12 @@ export default function ContactPage() {
                 [ 04 ] · Base of operations
               </p>
               <h2 className="mt-6 font-display text-4xl font-semibold leading-tight tracking-tight md:text-6xl">
-                Patna, Bihar — IN.
+                Kingston, Ontario — CA.
               </h2>
             </div>
             <div className="flex flex-col items-start gap-3 md:items-end">
               <a
-                href="https://www.google.com/maps/dir/?api=1&destination=6H%2F19+Bhoothnath+Road%2C+Bahadurpur+Housing+Colony%2C+Patna%2C+Bihar+800026%2C+India"
+                href="https://www.google.com/maps/dir/?api=1&destination=2635+Delmar+Street%2C+Kingston%2C+Ontario%2C+Canada+K7P+0H9"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group inline-flex h-11 items-center gap-2.5 border border-ink bg-ink px-5 text-[13px] font-medium text-bg transition-colors hover:border-accent hover:bg-accent hover:text-accent-ink"
@@ -127,7 +127,7 @@ export default function ContactPage() {
                 </span>
               </a>
               <p className="font-mono text-[11px] uppercase tracking-widest text-ink-muted">
-                25.6093° N · 85.1376° E
+                44.2312° N · 76.4860° W
               </p>
             </div>
           </div>
@@ -175,10 +175,10 @@ function MapFrame() {
       </svg>
       {/* Corner labels */}
       <div className="absolute left-4 top-4 font-mono text-[10px] uppercase tracking-widest text-ink-faint">
-        BHOOTHNATH RD · PAT
+        DELMAR ST · YGK
       </div>
       <div className="absolute right-4 top-4 font-mono text-[10px] uppercase tracking-widest text-ink-faint">
-        Bahadurpur / HQ
+        Kingston / HQ
       </div>
       <div className="absolute bottom-4 left-4 font-mono text-[10px] uppercase tracking-widest text-ink-faint">
         [ Approx. visualization ]

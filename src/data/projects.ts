@@ -43,8 +43,22 @@ export function getProjectThumbnail(p: Project): string | null {
 
 export const projects: Project[] = [
   {
-    id: "pagz",
+    id: "trio-ev",
     idx: "01",
+    client: "Trio EV",
+    title: "Drive smart. Go green.",
+    description:
+      "Brand site for an electric vehicle company — sustainability-led storytelling paired with a clean, performance-minded product showcase.",
+    year: "2025",
+    tags: ["Brand Site", "EV", "Web"],
+    featured: true,
+    url: "https://trioev.com/",
+    gradient:
+      "radial-gradient(ellipse at 70% 30%, #22d3ee 0%, transparent 50%), radial-gradient(ellipse at 30% 80%, #d4ff3a 0%, transparent 40%), #0a0b0d",
+  },
+  {
+    id: "pagz",
+    idx: "02",
     client: "PAGZ",
     title: "Custom print, on demand.",
     description:
@@ -58,7 +72,7 @@ export const projects: Project[] = [
   },
   {
     id: "atari",
-    idx: "02",
+    idx: "03",
     client: "Atari",
     title: "A retro-inspired web client.",
     description:
@@ -71,16 +85,16 @@ export const projects: Project[] = [
       "radial-gradient(ellipse at 80% 20%, #d4ff3a 0%, transparent 40%), radial-gradient(ellipse at 20% 80%, #3b82f6 0%, transparent 50%), #0a0b0d",
   },
   {
-    id: "trio-ev",
-    idx: "03",
-    client: "Trio EV",
-    title: "Drive smart. Go green.",
+    id: "charging-trio-ev",
+    idx: "04",
+    client: "Charging Trio EV",
+    title: "Go green with our charging station",
     description:
-      "Brand site for an electric vehicle company — sustainability-led storytelling paired with a clean, performance-minded product showcase.",
+      "Brand site for an EV Charging !",
     year: "2025",
     tags: ["Brand Site", "EV", "Web"],
     featured: true,
-    url: "https://www.trio-ev.com/",
+    url: "https://charging.trioev.com/",
     gradient:
       "radial-gradient(ellipse at 70% 30%, #22d3ee 0%, transparent 50%), radial-gradient(ellipse at 30% 80%, #d4ff3a 0%, transparent 40%), #0a0b0d",
   },

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { PageIntro } from "@/components/ui/page-intro";
-import { PortfolioGrid } from "@/components/sections/portfolio-grid";
+import { PortfolioShowroom } from "@/components/sections/portfolio-showroom";
 import { CTA } from "@/components/sections/cta";
 
 export const metadata: Metadata = {
@@ -21,7 +21,7 @@ export default function PortfolioPage() {
         }
         subtitle="A selection of recent engagements. For commercial-in-confidence briefs or further detail, reach out — happy to share."
       />
-      <PortfolioGrid />
+      <PortfolioShowroom />
       <CTA />
     </>
   );

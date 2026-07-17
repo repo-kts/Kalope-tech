@@ -35,10 +35,10 @@ export function CTA() {
                 <span className="transition-transform group-hover:translate-x-1">→</span>
               </Link>
               <a
-                href="mailto:contact@kalope.tech"
+                href="mailto:kalopetechservices@gmail.com"
                 className="group inline-flex h-14 items-center justify-between border border-bg/30 px-6 text-[15px] font-medium text-bg transition-colors hover:border-bg"
               >
-                contact@kalope.tech
+                kalopetechservices@gmail.com
                 <span className="transition-transform group-hover:translate-x-1">↗</span>
               </a>
             </div>

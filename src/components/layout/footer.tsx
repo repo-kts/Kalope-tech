@@ -58,10 +58,10 @@ export function Footer() {
               [ contact.direct ]
             </p>
             <a
-              href="mailto:contact@kalope.tech"
+              href="mailto:kalopetechservices@gmail.com"
               className="mt-4 block font-display text-3xl font-medium hover:text-accent md:text-4xl"
             >
-              contact@kalope.tech
+              kalopetechservices@gmail.com
             </a>
             <a
               href="tel:+919341492504"
@@ -74,7 +74,7 @@ export function Footer() {
               and well-crafted digital products for ambitious teams.
               <br />
               <span className="mt-3 block text-ink-faint">
-                6H/19 Bhoothnath Road, Bahadurpur Housing Colony, Patna — 800026, Bihar
+                2635 Delmar Street, Kingston, Ontario, Canada — K7P 0H9
               </span>
             </p>
           </div>
@@ -104,9 +104,9 @@ export function Footer() {
               Base
             </p>
             <p className="mt-4 text-[14px] leading-relaxed text-ink-muted">
-              Patna / IN<br />
-              25.6093° N<br />
-              85.1376° E
+              Kingston / CA<br />
+              44.2312° N<br />
+              76.4860° W
             </p>
           </div>
         </div>

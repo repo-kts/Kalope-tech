@@ -13,7 +13,7 @@ export default function HomePage() {
       <Ticker />
       <ServicesGrid />
       <AboutPreview />
-      <PortfolioGrid limit={3} />
+      <PortfolioGrid limit={4} />
       <Testimonials />
       <CTA />
     </>
